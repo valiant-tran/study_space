@@ -20,7 +20,7 @@ const inputType = computed(() => (isPassword.value && showPassword.value ? 'text
 
 <template>
   <div>
-    <label :for="id" class="mb-1.5 block text-sm font-medium text-[#182018]">{{ label }}</label>
+    <label :for="id" class="mb-1.5 block text-sm font-medium text-neutral-200">{{ label }}</label>
     <div class="relative">
       <input
         :id="id"
@@ -42,7 +42,7 @@ const inputType = computed(() => (isPassword.value && showPassword.value ? 'text
       <button
         v-if="isPassword"
         type="button"
-        class="absolute inset-y-0 right-0 px-3.5 text-sm font-medium text-[#607c35] hover:text-[#182018]"
+        class="absolute inset-y-0 right-0 px-3.5 text-sm font-medium text-[#d8f56a] hover:text-[#e8ff9b]"
         :aria-label="showPassword ? 'Hide password' : 'Show password'"
         @click="showPassword = !showPassword"
       >
@@ -50,6 +50,6 @@ const inputType = computed(() => (isPassword.value && showPassword.value ? 'text
       </button>
     </div>
     <p v-if="error" :id="`${id}-msg`" class="mt-1.5 text-sm text-red-600" aria-live="polite">{{ error }}</p>
-    <p v-else-if="hint" :id="`${id}-msg`" class="mt-1.5 text-sm text-gray-500">{{ hint }}</p>
+    <p v-else-if="hint" :id="`${id}-msg`" class="mt-1.5 text-sm text-neutral-400">{{ hint }}</p>
   </div>
 </template>
