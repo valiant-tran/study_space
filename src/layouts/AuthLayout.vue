@@ -25,7 +25,7 @@ const reasons = [
 </script>
 
 <template>
-  <div class="min-h-screen bg-[#101211] text-[#182018]">
+  <div class="min-h-screen bg-[#101211] text-[#f4f3ef]">
     <div class="mx-auto grid min-h-screen max-w-6xl gap-8 px-4 py-8 sm:px-6 lg:grid-cols-2 lg:items-center lg:gap-12 lg:py-12">
       <!-- Form -->
       <main class="order-1 lg:order-2">
