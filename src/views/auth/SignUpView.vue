@@ -75,9 +75,9 @@ async function onSubmit() {
       <BaseButton :loading="loading">{{ loading ? 'Creating account…' : 'Sign up' }}</BaseButton>
 
       <p class="text-center text-sm text-[#a9aaa9]">
-        <RouterLink to="/privacy" class="font-medium text-[#607c35] hover:text-[#182018] hover:underline">Privacy Policy</RouterLink>
+        <RouterLink to="/privacy" class="font-medium text-[#d8f56a] hover:text-[#e8ff9b] hover:underline">Privacy Policy</RouterLink>
         <span aria-hidden="true"> · </span>
-        <RouterLink to="/terms" class="font-medium text-[#607c35] hover:text-[#182018] hover:underline">Terms of Service</RouterLink>
+        <RouterLink to="/terms" class="font-medium text-[#d8f56a] hover:text-[#e8ff9b] hover:underline">Terms of Service</RouterLink>
       </p>
 
       <p class="text-center text-sm leading-6 text-[#a9aaa9]">
@@ -86,7 +86,7 @@ async function onSubmit() {
 
       <p class="text-center text-sm text-[#a9aaa9]">
         Already have an account?
-        <RouterLink to="/login" class="font-semibold text-[#607c35] hover:text-[#182018] hover:underline">Log in</RouterLink>
+        <RouterLink to="/login" class="font-semibold text-[#d8f56a] hover:text-[#e8ff9b] hover:underline">Log in</RouterLink>
       </p>
     </form>
   </AuthLayout>
